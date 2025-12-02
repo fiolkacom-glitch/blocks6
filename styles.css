@@ -1,0 +1,60 @@
+.container {
+  display: grid;
+  grid-template-columns: 2fr 3fr 1.5fr; /* три колонки */
+  grid-template-rows: auto auto auto auto; /* четыре строки: три для контента + одна для футера */
+  gap: 12px;
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Общие стили */
+.container > div {
+  border-radius: 12px;
+  padding: 24px;
+  color: #000;
+}
+
+/* Широкий блок */
+.wide {
+  grid-column: 1;
+  grid-row: 1;
+  background-color: #2e8b57;
+  color: #fff;
+}
+
+/* Во всю ширину */
+.full {
+  grid-column: 2;
+  grid-row: 1;
+  background-color: #ffd54f;
+}
+
+/* Нижний блок */
+.lower {
+  grid-column: 1 / span 2; /* занимает первые две колонки */
+  grid-row: 2;
+  background-color: #ff8c00;
+  text-align: center;
+  font-weight: 600;
+}
+
+/* Большой блок — квадрат */
+.large {
+  grid-column: 1;
+  grid-row: 3;
+  background-color: #ff6f91;
+  aspect-ratio: 1 / 1;
+  height:130px;
+  weight:130px;
+}
+
+/* Футер — отдельная колонка и отдельная строка */
+.footer {
+  grid-column: 3;   /* последняя колонка */
+  grid-row: 4;      /* последняя строка */
+  background-color: #1e88e5;
+  color: #fff;
+  height:15px;
+  weight:90px;
+}
